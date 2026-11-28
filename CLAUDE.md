@@ -19,6 +19,10 @@ mise run update-to-main # pin Toha to its main branch, then install
 
 Build the site (what CI runs): `hugo --minify` (output in `public/`, which is gitignored).
 
+Toha requires Hugo ≥ 0.163 (see the theme's `theme.toml`), and Hugo ≥ 0.170 no longer bundles LibSass, so a **Dart Sass** binary must be on `PATH` (`brew install sass/sass/sass` locally; CI workflows install it via `snap install dart-sass`). Without it the build fails with "no Dart Sass binary found".
+
+When updating Toha, diff the old and new theme tags for every file under `layouts/` and `assets/styles/` that this repo overrides, and port the upstream changes into the overrides (the overrides fully shadow the theme's files, so upstream fixes are otherwise lost). `assets/styles/variables.scss` is especially important: it replaces the theme's whole variable map, so new keys upstream must be copied in.
+
 `hugo mod npm pack` regenerates `package.json` from the theme's dependencies — the `comments` block in `package.json` maps each dev dependency to the module that requires it. Don't hand-edit those dependency versions; update the theme instead.
 
 ## Architecture

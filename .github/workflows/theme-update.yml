@@ -18,6 +18,10 @@ jobs:
         with:
           node-version: 20
 
+      # Hugo >= 0.170 no longer bundles LibSass; Toha's styles need Dart Sass.
+      - name: Install Dart Sass
+        run: sudo snap install dart-sass
+
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:

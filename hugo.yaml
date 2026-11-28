@@ -1,6 +1,6 @@
 baseURL: https://aronberger.com
 
-languageCode: en
+locale: en
 title: "Aron Berger"
 
 # Use Hugo modules to add theme
@@ -25,13 +25,13 @@ module:
 # For any more details, you can check the official documentation: https://gohugo.io/content-management/multilingual/
 languages:
   en:
-    languageCode: en
-    languageName: English
+    locale: en
+    label: English
     title: "Aron Berger"
     weight: 1
   bn:
-    languageCode: bn
-    languageName: বাংলা
+    locale: bn
+    label: বাংলা
     title: জনের ব্লগ
     weight: 2
     disabled: true
@@ -222,7 +222,7 @@ params:
       enable: true
       # # If you want to use different country flag for a language, specify them here.
       # flagOverwrites:
-      #   - languageCode: en
+      #   - locale: en
       #     countryCode: us
 
     # Enable this to use `embed-pdf` shortcode.
