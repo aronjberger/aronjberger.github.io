@@ -1,5 +1,5 @@
 [tools]
-hugo-extended = '0.148.2'
+hugo-extended = '0.170.1'
 node = '24.6.0'
 go = '1.25.0'
 
