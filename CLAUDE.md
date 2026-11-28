@@ -41,4 +41,3 @@ When updating Toha, diff the old and new theme tags for every file under `layout
 - Push to `main` → `.github/workflows/merge-to-main.yml` builds and publishes `public/` to the `gh-pages` branch (GitHub Pages, custom domain via `static/CNAME`).
 - `.github/workflows/theme-update.yml` runs nightly, runs `hugo mod get -u` + `hugo mod npm pack`, and opens an automated "Update theme" PR (the `[create-pull-request] automated change` commits in history).
 - `.github/workflows/pull-request.yml` builds the site on every PR (the only PR check).
-- `netlify.toml` and `.gitlab-ci.yml` are inherited from the theme's example site and aren't the actual deploy path.
