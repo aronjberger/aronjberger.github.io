@@ -1,0 +1,32 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Home from '../components/home.astro';
+import Section from '../components/section.astro';
+import About from '../components/about.astro';
+import Skills from '../components/skills.astro';
+import Experiences from '../components/experiences.astro';
+import Education from '../components/education.astro';
+import site from '../data/site.json';
+
+// Order, names and ids come from `sections` in site.json, shared with the nav and footer.
+const components: Record<string, any> = {
+  about: About,
+  skills: Skills,
+  experiences: Experiences,
+  education: Education,
+};
+---
+
+<Layout isHome>
+  <Home />
+  {
+    site.sections.map(({ id, name }, index) => {
+      const Content = components[id];
+      return (
+        <Section index={index}>
+          <Content id={id} name={name} />
+        </Section>
+      );
+    })
+  }
+</Layout>

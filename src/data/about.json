@@ -1,0 +1,40 @@
+{
+  "designation": "Lighting Design Co-op",
+  "company": {
+    "name": "Duke Energy",
+    "url": "https://www.duke-energy.com"
+  },
+  "summary": "I’m a motivated Electrical Engineering student known for exceptional problem-solving abilities and strong leadership skills. I’m proficient in Arduino development, soldering techniques, and programming languages including C++, Python, and LabVIEW. I consistently apply technical knowledge to complex challenges and pioneer innovative solutions.",
+  "softSkills": [
+    {
+      "name": "Leadership",
+      "percentage": 80,
+      "color": "blue"
+    },
+    {
+      "name": "Collaboration",
+      "percentage": 90,
+      "color": "yellow"
+    },
+    {
+      "name": "Problem Solving",
+      "percentage": 85,
+      "color": "orange"
+    },
+    {
+      "name": "Circuit Design",
+      "percentage": 60,
+      "color": "#05CF82"
+    },
+    {
+      "name": "Quality Assurance",
+      "percentage": 80,
+      "color": "#A259FF"
+    },
+    {
+      "name": "Adaptability",
+      "percentage": 85,
+      "color": "#19BCFE"
+    }
+  ]
+}

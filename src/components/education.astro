@@ -1,0 +1,79 @@
+---
+import { Image } from 'astro:assets';
+import { Icon } from 'astro-icon/components';
+import degrees from '../data/education.json';
+import { resolveImage } from '../utils/images';
+
+interface Props {
+  id: string;
+  name: string;
+}
+
+const { id, name } = Astro.props;
+---
+
+<div class="container-fluid anchor pb-5 education-section" id={id}>
+  <h1 class="text-center">{name}</h1>
+  <div class="container">
+    <table class="education-info-table" role="presentation">
+      <tbody>
+        {
+          degrees.map(({ name, timeframe, institution, grade, courses }) => (
+            <tr>
+              <td class="icon">
+                {degrees.length > 1 && <div class="hline" />}
+                <div class="icon-holder">
+                  <Icon name="fa6-solid:building-columns" class="icon-inline" />
+                </div>
+              </td>
+              <td class="line">
+                <div />
+              </td>
+              <td class="details">
+                <div class="degree-info card">
+                  <div class="logo-holder">
+                    <Image class="company-logo" src={resolveImage(institution.logo)} height={64} densities={[1, 2]} alt={institution.name} />
+                  </div>
+                  <div class="row">
+                    <div class="col-lg-10 col-md-8">
+                      <h5>
+                        <a href={institution.url} title={institution.name} target="_blank" rel="noopener">
+                          {institution.name}
+                        </a>
+                      </h5>
+                    </div>
+                    <div class="timeframe col-lg-2 col-md-4">{timeframe}</div>
+                  </div>
+                  <h6>{name}</h6>
+                  <h6>
+                    <span class="text-heading">{grade.scale}: </span>
+                    {grade.achieved} / {grade.outOf}
+                  </h6>
+                  <div class="taken-courses">
+                    <h6 class="text-heading">Relevant Coursework:</h6>
+                    <ul>
+                      {courses.names.map((course, index) => (
+                        <li class:list={['course', index >= courses.collapseAfter && 'hidden-course']}>{course}</li>
+                      ))}
+                    </ul>
+                    {courses.names.length > courses.collapseAfter && (
+                      <button type="button" class="btn btn-link show-more-btn pt-0 ms-2" aria-expanded="false">
+                        Show More
+                      </button>
+                    )}
+                  </div>
+                </div>
+              </td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<script>
+  import { setupCourseToggles } from '../scripts/course-toggle';
+
+  setupCourseToggles();
+</script>

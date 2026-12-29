@@ -1,0 +1,31 @@
+---
+interface Props {
+  name: string;
+  /** Multiple of 5, from 0 to 100 (see the animations in styles/_about.scss). */
+  percentage: number;
+  /** A color name from styles/_about.scss, or any #hex value. */
+  color: string;
+}
+
+const { name, percentage, color } = Astro.props;
+const isHex = color.startsWith('#');
+const style = isHex ? `border-color: ${color}` : undefined;
+
+// The ring is two half circles: the right one fills first, then the left.
+const right = Math.min(percentage, 50);
+const left = percentage - right;
+---
+
+<div class="col-6 col-lg-4 p-2">
+  <div class:list={['circular-progress', !isHex && color]}>
+    <span class="circular-progress-left">
+      <span
+        class={`circular-progress-bar circular-progress-percentage-${left} circular-progress-percentage-50-delay`}
+        style={style}></span>
+    </span>
+    <span class="circular-progress-right">
+      <span class={`circular-progress-bar circular-progress-percentage-${right}`} style={style}></span>
+    </span>
+    <div class="circular-progress-value">{name}</div>
+  </div>
+</div>

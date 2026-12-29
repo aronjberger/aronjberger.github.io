@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Electrical Engineering (B.S.)",
+    "timeframe": "2023-Present",
+    "institution": {
+      "name": "University of Cincinnati",
+      "url": "https://ceas.uc.edu/academics/departments/electrical-computer-engineering/degrees-programs/electrical-engineering-bachelor-of-science.html",
+      "logo": "education/UC.jpeg"
+    },
+    "grade": {
+      "scale": "GPA",
+      "achieved": "3.95",
+      "outOf": "4.0"
+    },
+    "courses": {
+      "collapseAfter": 4,
+      "names": [
+        "Digital Design",
+        "Electronics I",
+        "Electronics II",
+        "Network Analysis",
+        "Signals and Systems",
+        "Semiconductor Devices",
+        "Engineer Design Thinking",
+        "Semiconductor Physics"
+      ]
+    }
+  }
+]

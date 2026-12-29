@@ -1,0 +1,46 @@
+[
+  {
+    "company": {
+      "name": "Duke Energy",
+      "url": "https://www.duke-energy.com",
+      "location": "Cincinnati, Ohio",
+      "logo": "experiences/Duke-Energy.jpg",
+      "overview": "Duke Energy is one of the largest energy holding companies in the United States, providing electric and natural gas service to millions of customers across the Carolinas, Florida, Indiana, Ohio, and Kentucky."
+    },
+    "positions": [
+      {
+        "designation": "Lighting Design Co-op",
+        "start": "Aug 2026",
+        "responsibilities": [
+          "Complete an average of 5 outdoor lighting designs per week for business, residential, and municipal customers, owning each project from on-site consultation through signed contract and work order release.",
+          "Redesigned lighting for an underlit 4-building apartment complex, replacing 10 fixtures with 4 better-placed, better-selected units to improve coverage, eliminate photosensor cross-triggering, and cut customer cost by 75%.",
+          "Perform photometric analysis to select fixtures and placement that meet footcandle and uniformity targets while minimizing light trespass onto neighboring properties.",
+          "Specify fixture, wattage, and bracket hardware for each pole and design its electrical connection, calculating voltage drop and planning underground routing."
+        ]
+      }
+    ]
+  },
+  {
+    "company": {
+      "name": "Valco Melton",
+      "url": "https://valcomelton.com",
+      "location": "Cincinnati, Ohio",
+      "logo": "experiences/Valco-Melton.jpg",
+      "overview": "Valco Melton is a global leader in the manufacturing of adhesive dispensing equipment and quality assurance systems. Established in 1952, the company designs and produces machinery for applying adhesives as well as high-speed vision inspection systems for in-line quality control."
+    },
+    "positions": [
+      {
+        "designation": "Electronics Quality Engineer",
+        "start": "Aug 2024",
+        "end": "Apr 2026",
+        "responsibilities": [
+          "Designed and implemented a PCB retrofit solution that enhanced an existing test harness, extending its functionality to support the latest cable variants.",
+          "Overhauled a burn-in rack’s 80-cable infrastructure, improving defect detection sensitivity and preventing subtle errors from reaching the field.",
+          "Strengthened electrostatic discharge safety protocols by utilizing quantitative data and industry standards to devise solutions that helped resolve critical ISO audit findings.",
+          "Automated data collection and formatting for monthly continuous-improvement meetings, reducing information analysis time by 70%.",
+          "Engineered a scalable Microsoft Power Query solution to automate parts list aggregation and comparison across control unit families; replacing a manual process that degraded with complexity, improving assembly accuracy and consistency."
+        ]
+      }
+    ]
+  }
+]

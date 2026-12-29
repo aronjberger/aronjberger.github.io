@@ -1,0 +1,26 @@
+---
+import { Image } from 'astro:assets';
+import { resolveImage } from '../utils/images';
+
+interface Props {
+  name: string;
+  logo: string;
+  url: string;
+}
+
+const { name, logo, url } = Astro.props;
+---
+
+<div class="col-xs-12 col-sm-6 col-lg-4 pt-2">
+  <a class="text-decoration-none" href={url} title={name} target="_blank" rel="noopener">
+    <div class="card">
+      <div class="card-head d-flex">
+        <Image class="card-img-xs" src={resolveImage(logo)} width={24} densities={[1, 2, 3]} alt="" />
+        <h5 class="card-title">{name}</h5>
+      </div>
+      <div class="card-body text-justify pt-1 pb-1">
+        <p class="card-text"></p>
+      </div>
+    </div>
+  </a>
+</div>

@@ -1,0 +1,20 @@
+---
+import SkillCard from './skill-card.astro';
+import skills from '../data/skills.json';
+
+interface Props {
+  id: string;
+  name: string;
+}
+
+const { id, name } = Astro.props;
+---
+
+<div class="container-fluid anchor pb-5 skills-section" id={id}>
+  <h1 class="text-center">{name}</h1>
+  <div class="container p-0 pt-4">
+    <div class="row mx-0">
+      {skills.map((skill) => <SkillCard {...skill} />)}
+    </div>
+  </div>
+</div>

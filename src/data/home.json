@@ -1,0 +1,12 @@
+{
+  "name": "Aron Berger",
+  "nickname": "Aron",
+  "greeting": "Hi! I'm",
+  "photo": "aron-berger.png",
+  "background": "background.jpg",
+  "taglines": [
+    "I am an Electrical Engineer",
+    "I am a student at the University of Cincinnati ('28)",
+    "I am passionate about applying electronics to improve everyday life"
+  ]
+}

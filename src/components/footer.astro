@@ -1,0 +1,55 @@
+---
+import { Icon } from 'astro-icon/components';
+import site from '../data/site.json';
+
+const { email, phone, linkedin } = site.contact;
+const contacts = [
+  { icon: 'fa6-solid:envelope', label: email, url: `mailto:${email}` },
+  { icon: 'fa6-brands:linkedin', label: site.title, url: linkedin },
+  { icon: 'fa6-solid:phone-flip', label: phone, url: `tel:+1${phone.replace(/\D/g, '')}` },
+];
+---
+
+<footer id="footer" class="container-fluid text-center align-content-center footer pb-2">
+  <div class="container pt-5">
+    <div class="row text-start">
+      <div class="col-md-4 col-sm-12">
+        <h5>Navigation</h5>
+        <ul>
+          {
+            site.sections.map(({ id, name }) => (
+              <li class="nav-item">
+                <a href={`/#${id}`}>{name}</a>
+              </li>
+            ))
+          }
+          <li class="nav-item">
+            <a href={site.resumeUrl}>Resume</a>
+          </li>
+        </ul>
+      </div>
+      <div class="col-md-4 col-sm-12">
+        <h5>Contact me:</h5>
+        <ul>
+          {
+            contacts.map(({ icon, label, url }) => (
+              <li>
+                <a href={url} target="_blank" rel="noopener">
+                  <span>
+                    <Icon name={icon} class="icon-inline" />
+                  </span> <span>{label}</span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </div>
+  </div>
+  <hr />
+  <div class="container">
+    <div class="row d-flex justify-content-center">
+      <div class="col-md-4 text-center">{site.copyright}</div>
+    </div>
+  </div>
+</footer>
