@@ -1,0 +1,29 @@
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.svg-inverted {
+  filter: invert(1);
+}
+
+.logo-holder {
+  height: 64px;
+  margin-bottom: 1em;
+}
+
+.company-logo {
+  display: inline;
+  max-height: 100%;
+  width: auto;
+}
+
+// Font Awesome icons that sit in a line of text.
+.icon-inline {
+  display: inline-block;
+  box-sizing: content-box;
+  width: auto;
+  height: 1em;
+  overflow: visible;
+  vertical-align: -0.125em;
+}

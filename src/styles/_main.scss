@@ -1,0 +1,67 @@
+/*
+  Removed smooth scrolling implementation in main.js in favor of
+  simpler css approach.
+  See: https://css-tricks.com/snippets/jquery/smooth-scrolling/
+*/
+*,
+html {
+  scroll-behavior: smooth !important;
+}
+
+body {
+  position: relative;
+}
+
+/*
+  Fixes anchor overlapping with header.
+  See: https://stackoverflow.com/questions/4086107/fixed-page-header-overlaps-in-page-anchors
+  */
+:target::before {
+  content: '';
+  display: block;
+  height: 2em; /* fixed header height*/
+  margin: -2em 0 0; /* negative fixed header height */
+}
+
+body {
+  background-color: get-light-color('bg-primary');
+  font-family: 'Mulish';
+}
+
+.bg-primary {
+  background-color: get-light-color('bg-primary') !important;
+}
+
+.bg-secondary {
+  background-color: get-light-color('bg-secondary') !important;
+}
+
+.hidden {
+  display: none !important;
+}
+
+@include media('<=small') {
+  .section-holder {
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+
+  .skills-section {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+html[data-theme='dark'] {
+  body {
+    background-color: get-dark-color('bg-primary');
+    color: get-dark-color('text-color');
+  }
+
+  .bg-primary {
+    background-color: get-dark-color('bg-primary') !important;
+  }
+  .bg-secondary {
+    background-color: get-dark-color('bg-secondary') !important;
+  }
+}

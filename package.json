@@ -1,61 +1,34 @@
 {
-  "comments": {
-    "dependencies": {},
-    "devDependencies": {
-      "@fontsource/mulish": "github.com/hugo-toha/toha/v4",
-      "@fortawesome/fontawesome-free": "github.com/hugo-toha/toha/v4",
-      "bootstrap": "github.com/hugo-toha/toha/v4",
-      "eslint": "github.com/hugo-toha/toha/v4",
-      "eslint-config-prettier": "github.com/hugo-toha/toha/v4",
-      "eslint-config-standard": "github.com/hugo-toha/toha/v4",
-      "eslint-plugin-import": "github.com/hugo-toha/toha/v4",
-      "eslint-plugin-n": "github.com/hugo-toha/toha/v4",
-      "eslint-plugin-no-jquery": "github.com/hugo-toha/toha/v4",
-      "eslint-plugin-promise": "github.com/hugo-toha/toha/v4",
-      "feather-icons": "github.com/hugo-toha/toha/v4",
-      "filterizr": "github.com/hugo-toha/toha/v4",
-      "flag-icons": "github.com/hugo-toha/toha/v4",
-      "fuse.js": "github.com/hugo-toha/toha/v4",
-      "highlight.js": "github.com/hugo-toha/toha/v4",
-      "imagesloaded": "github.com/hugo-toha/toha/v4",
-      "include-media": "github.com/hugo-toha/toha/v4",
-      "katex": "github.com/hugo-toha/toha/v4",
-      "mark.js": "github.com/hugo-toha/toha/v4",
-      "mermaid": "github.com/hugo-toha/toha/v4",
-      "plyr": "github.com/hugo-toha/toha/v4",
-      "popper.js": "github.com/hugo-toha/toha/v4",
-      "typeit": "github.com/hugo-toha/toha/v4"
-    }
+  "name": "aronberger-portfolio",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "astro": "astro"
   },
-  "dependencies": {},
+  "engines": {
+    "node": ">=24.19.0"
+  },
+  "dependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/sitemap": "^3.7.8",
+    "@fontsource/mulish": "^6.0.1",
+    "@iconify-json/fa6-brands": "^1.2.6",
+    "@iconify-json/fa6-solid": "^1.2.4",
+    "@popperjs/core": "^2.11.8",
+    "astro": "^7.5.4",
+    "astro-icon": "^1.2.0",
+    "bootstrap": "^5.3.9",
+    "include-media": "^2.0.0",
+    "sass": "^1.109.0",
+    "typeit": "^8.8.7",
+    "typescript": "^5.9.3"
+  },
   "devDependencies": {
-    "@fontsource/mulish": "4.5.13",
-    "@fortawesome/fontawesome-free": "^6.6.0",
-    "bootstrap": "^5.3.3",
-    "eslint": "^8.31.0",
-    "eslint-config-prettier": "^8.6.0",
-    "eslint-config-standard": "^17.0.0",
-    "eslint-plugin-import": "^2.26.0",
-    "eslint-plugin-n": "^15.6.0",
-    "eslint-plugin-no-jquery": "^2.7.0",
-    "eslint-plugin-promise": "^6.1.1",
-    "feather-icons": "^4.29.1",
-    "filterizr": "^2.2.4",
-    "flag-icons": "^7.2.3",
-    "fuse.js": "^6.6.2",
-    "highlight.js": "^11.6.0",
-    "imagesloaded": "^5.0.0",
-    "include-media": "^1.4.10",
-    "katex": "^0.16.11",
-    "mark.js": "^8.11.1",
-    "mermaid": "^11.10.0",
-    "plyr": "^3.7.2",
-    "popper.js": "^1.16.1",
-    "typeit": "^8.8.7"
-  },
-  "name": "hugo-toha.github.io",
-  "version": "0.1.0",
-  "workspaces": [
-    "packages/hugoautogen"
-  ]
+    "@types/bootstrap": "^5.2.11"
+  }
 }

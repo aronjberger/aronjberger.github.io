@@ -1,0 +1,48 @@
+---
+import { Icon } from 'astro-icon/components';
+import SoftSkill from './soft-skill.astro';
+import about from '../data/about.json';
+import home from '../data/home.json';
+import site from '../data/site.json';
+
+interface Props {
+  id: string;
+}
+
+const { id } = Astro.props;
+const socials = [
+  { name: 'Email', icon: 'fa6-solid:envelope', url: `mailto:${site.contact.email}` },
+  { name: 'LinkedIn', icon: 'fa6-brands:linkedin', url: site.contact.linkedin },
+];
+---
+
+<div class="container anchor p-lg-5 about-section" id={id}>
+  <div class="row pt-sm-2 pt-md-4 align-self-center">
+    <div class="col-sm-6">
+      <h3 class="p-1">{home.name}</h3>
+      <h5 class="p-1">
+        {about.designation} at <a href={about.company.url} title={about.company.name} target="_blank" rel="noopener">{about.company.name}</a>
+      </h5>
+      <p class="p-1 text-left">{about.summary}</p>
+      <div class="text-container ms-auto">
+        <ul class="social-link d-flex">
+          {
+            socials.map(({ name, icon, url }) => (
+              <li>
+                <a href={url} title={name} aria-label={name} target="_blank" rel="noopener">
+                  <Icon name={icon} class="icon-inline" />
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+      <a class="btn btn-dark" href={site.resumeUrl} title="My Resume" target="_blank">My Resume</a>
+    </div>
+    <div class="col-sm-6 pt-5 ps-md-4 ps-sm-3 pt-sm-0 mobile-hide-skills">
+      <div class="row">
+        {about.softSkills.map((skill) => <SoftSkill {...skill} />)}
+      </div>
+    </div>
+  </div>
+</div>

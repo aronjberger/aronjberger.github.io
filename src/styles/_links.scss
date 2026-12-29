@@ -1,0 +1,33 @@
+a {
+  color: get-light-color('accent-color');
+  @include transition();
+
+  &:link {
+    text-decoration: none;
+  }
+
+  &:hover,
+  &:focus {
+    -webkit-text-decoration: get-light-color('hover-over-accent-color') underline;
+    text-decoration: get-light-color('hover-over-accent-color') underline;
+    color: get-light-color('hover-over-accent-color');
+    @include transition();
+  }
+}
+
+.anchor {
+  padding-top: 3.5rem;
+}
+
+html[data-theme='dark'] {
+  a {
+    color: get-dark-color('accent-color');
+
+    &:hover,
+    &:focus {
+      -webkit-text-decoration: get-dark-color('hover-over-accent-color') underline;
+      text-decoration: get-dark-color('hover-over-accent-color') underline;
+      color: get-dark-color('hover-over-accent-color');
+    }
+  }
+}

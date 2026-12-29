@@ -1,0 +1,28 @@
+// Adapted from the Toha Hugo theme (MIT, https://github.com/hugo-toha/toha),
+// v4.17.0, trimmed to what this site uses. See LICENSE.
+@import 'bootstrap/scss/bootstrap';
+@import 'include-media/dist/include-media';
+
+@import './variables';
+@import './mixins';
+
+// components
+@import './cards';
+@import './buttons';
+@import './links';
+@import './texts';
+@import './images';
+@import './tables';
+
+// layouts
+@import './main';
+@import './404';
+
+// sections
+@import './navbar';
+@import './home';
+@import './about';
+@import './skills';
+@import './experiences';
+@import './education';
+@import './footer';

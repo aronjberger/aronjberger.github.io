@@ -1,0 +1,58 @@
+---
+import { Image } from 'astro:assets';
+import { Icon } from 'astro-icon/components';
+import ThemeSelector from './theme-selector.astro';
+import site from '../data/site.json';
+import { resolveImage } from '../utils/images';
+
+interface Props {
+  isHome: boolean;
+}
+
+const { isHome } = Astro.props;
+const prefix = isHome ? '' : '/';
+const links = [{ id: 'home', name: 'Home' }, ...site.sections];
+---
+
+<nav
+  class:list={['navbar navbar-expand-xl top-navbar shadow', isHome && 'transparent-navbar homepage']}
+  id="top-navbar"
+>
+  <div class="container">
+    <a class="navbar-brand" href="/">
+      <Image src={resolveImage('logo.png')} width={42} densities={[1, 2]} loading="eager" id="logo" alt="" />
+      {site.title}
+    </a>
+    <button
+      class:list={['navbar-toggler', isHome ? 'navbar-dark' : 'navbar-light']}
+      id="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#top-nav-items"
+      aria-controls="top-nav-items"
+      aria-expanded="false"
+      aria-label="menu"
+    >
+      <Icon name="menu" class="feather feather-menu" />
+    </button>
+
+    <div class="collapse navbar-collapse dynamic-navbar" id="top-nav-items">
+      <ul class="nav navbar-nav ms-auto">
+        {
+          links.map(({ id, name }) => (
+            <li class="nav-item">
+              <a class="nav-link" href={`${prefix}#${id}`}>
+                {name}
+              </a>
+            </li>
+          ))
+        }
+        <li id="top-navbar-divider" role="separator"></li>
+        <li class="nav-item">
+          <a class="nav-link" href={site.resumeUrl}>Resume</a>
+        </li>
+        <ThemeSelector />
+      </ul>
+    </div>
+  </div>
+</nav>

@@ -1,0 +1,57 @@
+[
+  {
+    "name": "IEEE",
+    "logo": "skills/IEEE.jpg",
+    "url": "https://www.ieee.org"
+  },
+  {
+    "name": "Python",
+    "logo": "skills/Python.png",
+    "url": "https://www.python.org"
+  },
+  {
+    "name": "C++",
+    "logo": "skills/cpp.png",
+    "url": "https://en.wikipedia.org/wiki/C%2B%2B"
+  },
+  {
+    "name": "LabVIEW",
+    "logo": "skills/LabVIEW.png",
+    "url": "https://www.ni.com/en/shop/labview?cid=PSEA-701VU00000DbXTpYAN-US-GOGSE_US+EN+LabVIEW+Brand"
+  },
+  {
+    "name": "Arduino",
+    "logo": "skills/Arduino.jpg",
+    "url": "https://www.arduino.cc"
+  },
+  {
+    "name": "SolidWorks",
+    "logo": "skills/SolidWorks.jpg",
+    "url": "https://www.solidworks.com"
+  },
+  {
+    "name": "CAMI CableEye",
+    "logo": "skills/CAMI.jpg",
+    "url": "https://www.camiresearch.com"
+  },
+  {
+    "name": "Autodesk Inventor",
+    "logo": "skills/Autodesk.png",
+    "url": "https://www.autodesk.com/products/inventor/overview"
+  },
+  {
+    "name": "Autodesk AutoCAD",
+    "logo": "skills/Autodesk.png",
+    "url": "https://www.autodesk.com/products/autocad/overview"
+  },
+  {
+    "name": "Multisim",
+    "logo": "skills/Multisim.png",
+    "url": "https://www.multisim.com"
+  },
+  {
+    "name": "LTspice",
+    "logo": "skills/LTspice.png",
+    "url": "https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator.html"
+  }
+]

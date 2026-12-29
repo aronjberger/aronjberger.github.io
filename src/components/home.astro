@@ -1,0 +1,50 @@
+---
+import { getImage, Image } from 'astro:assets';
+import { Icon } from 'astro-icon/components';
+import home from '../data/home.json';
+import site from '../data/site.json';
+import { resolveImage } from '../utils/images';
+
+// Widths match the media queries in styles/_home.scss, which pick one of these.
+const background = resolveImage(home.background);
+const sizes = { tiny: 500, small: 800, medium: 1200, large: 1500, full: 2560 };
+const backgroundStyle = (
+  await Promise.all(
+    Object.entries(sizes).map(async ([name, width]) => {
+      const { src } = await getImage({ src: background, width });
+      return `--home-bg-${name}: url('${src}')`;
+    }),
+  )
+).join('; ');
+---
+
+<div class="container-fluid home" id="home">
+  <div class="background container-fluid" style={backgroundStyle}></div>
+  <div class="container content text-center">
+    <Image
+      src={resolveImage(home.photo)}
+      width={148}
+      height={148}
+      densities={[1, 2]}
+      loading="eager"
+      class="rounded-circle mx-auto d-block img-fluid"
+      alt={home.nickname}
+    />
+    <h1 class="greeting">{home.greeting} {home.nickname}</h1>
+    <div class="typing-carousel">
+      <span id="typed" class="typed"></span>
+    </div>
+    <ul id="typing-carousel-data">
+      {home.taglines.map((tagline) => <li>{tagline}</li>)}
+    </ul>
+    <a href={`#${site.sections[0].id}`} class="arrow-center" aria-label={`Read More - ${home.nickname}`}>
+      <Icon name="fa6-solid:chevron-down" class="icon-inline arrow bounce" />
+    </a>
+  </div>
+</div>
+
+<script>
+  import { setupTypingCarousel } from '../scripts/typing-carousel';
+
+  setupTypingCarousel();
+</script>

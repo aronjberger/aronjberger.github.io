@@ -1,0 +1,35 @@
+{
+  "title": "Aron Berger",
+  "siteUrl": "https://aronberger.com",
+  "description": "Aron Berger's portfolio",
+  "openGraph": {
+    "title": "Aron's Portfolio",
+    "image": "/files/AB-Logo.png"
+  },
+  "copyright": "© 2026 Aron Berger",
+  "goatCounterUrl": "https://aronberger.goatcounter.com",
+  "resumeUrl": "/files/Aron-Berger-Resume.pdf",
+  "sections": [
+    {
+      "id": "about",
+      "name": "About"
+    },
+    {
+      "id": "skills",
+      "name": "Skills & Interests"
+    },
+    {
+      "id": "experiences",
+      "name": "Work Experience"
+    },
+    {
+      "id": "education",
+      "name": "Education"
+    }
+  ],
+  "contact": {
+    "email": "aronjberger@gmail.com",
+    "phone": "(614) 420-1683",
+    "linkedin": "https://www.linkedin.com/in/aron-berger-a142392b2/"
+  }
+}

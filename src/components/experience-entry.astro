@@ -1,0 +1,46 @@
+---
+import { Image } from 'astro:assets';
+import { Icon } from 'astro-icon/components';
+import { resolveImage } from '../utils/images';
+
+interface Props {
+  company: { name: string; url: string; location: string; logo: string; overview: string };
+  /** Most recent first. Leave out `end` for a current position. */
+  positions: { designation: string; start: string; end?: string; responsibilities: string[] }[];
+}
+
+const { company, positions } = Astro.props;
+const period = (start: string, end = 'Present') => `${start} - ${end}`;
+---
+
+<div class="col-10 col-lg-8">
+  <div class="experience-entry-heading">
+    <div class="logo-holder">
+      <Image class="company-logo" src={resolveImage(company.logo)} alt={company.name} />
+    </div>
+    <div class="company-heading">
+      <h5><a href={company.url} title={company.name} target="_blank" rel="noopener">{company.name}</a></h5>
+      <p class="text-muted">{period(positions[positions.length - 1].start, positions[0].end)}</p>
+    </div>
+    <p class="text-muted"><Icon name="fa6-solid:location-dot" class="icon-inline" /> {company.location}</p>
+    <p>{company.overview}</p>
+  </div>
+  <div class="positions">
+    {
+      positions.map(({ designation, start, end, responsibilities }) => (
+        <>
+          <div class="company-heading">
+            <h5 class="designation">{designation}</h5>
+            <p class="text-muted">{period(start, end)}</p>
+          </div>
+          <h6 class="text-heading">Responsibilities:</h6>
+          <ul class="justify-content-around">
+            {responsibilities.map((item) => (
+              <li>{item}</li>
+            ))}
+          </ul>
+        </>
+      ))
+    }
+  </div>
+</div>

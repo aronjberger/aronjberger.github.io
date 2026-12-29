@@ -1,0 +1,55 @@
+.btn-dark {
+  background-color: get-light-color('text-color') !important;
+  border-color: get-light-color('text-color') !important;
+  color: get-light-color('text-over-accent-color') !important;
+  @include transition();
+
+  &:hover,
+  &:focus {
+    background-color: get-light-color('accent-color') !important;
+    border-color: get-light-color('accent-color') !important;
+    @include transition();
+  }
+}
+
+.btn-link {
+  color: get-light-color('accent-color');
+
+  &:hover,
+  &:focus {
+    color: get-light-color('hover-over-accent-color');
+  }
+}
+
+.navbar-toggler {
+  border: none;
+
+  &:focus {
+    border: none;
+    outline: none !important;
+    box-shadow: none;
+  }
+}
+
+html[data-theme='dark'] {
+  .btn-dark {
+    background-color: get-dark-color('accent-color') !important;
+    border-color: get-dark-color('accent-color') !important;
+    color: get-dark-color('text-over-accent-color') !important;
+
+    &:hover,
+    &:focus {
+      background-color: get-dark-color('hover-over-accent-color') !important;
+      border-color: get-dark-color('hover-over-accent-color') !important;
+    }
+  }
+
+  .btn-link {
+    color: get-dark-color('accent-color');
+
+    &:hover,
+    &:focus {
+      color: get-dark-color('text-over-accent-color');
+    }
+  }
+}
