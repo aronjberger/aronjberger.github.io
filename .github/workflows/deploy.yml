@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Rebuild every January 1 (06:17 UTC, 1:17 AM Eastern) so the footer copyright year stays current
+  schedule:
+    - cron: '17 6 1 1 *'
 
 permissions:
   contents: write
